@@ -1,0 +1,157 @@
+# Compiled/binary files
+*.so
+*.a
+*.jar
+*.aar
+*.dex
+*.class
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+*.eggs/
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.swp
+*.swo
+*~
+
+# IDE related
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/workspace.code-workspace
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+*.sublime-workspace
+*.sublime-project
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.flutter_plugins
+.packages
+pubspec.lock
+.pub-cache/
+.pub/
+/build/
+coverage/
+.coverage
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/local.properties
+/android/build/
+
+# Gradle files
+*.gradle
+.gradle/
+
+# iOS/macOS related
+/ios/Pods/
+/ios/Podfile.lock
+/macos/Pods/
+/macos/Podfile.lock
+
+# Downloaded files and audio
+/downloaded_music/
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.mp3
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Dependency files
+*.json (lock files)
+poetry.lock
+requirements.lock
+
+# Build and test directories
+/build/
+/dist/
+/android/build/
+/ios/build/
+/macos/build/
+/linux/build/
+/windows/build/
+/web/build/
+test_output/
+android_test_output/
+
+# Caches and generated files
+.gradle/
+.m2/
+*.xcarchive
+DerivedData/
+*.xcworkspace/xcuserdata/
+
+# Local properties (sensitive)
+local.properties
+.env
+.env.local
+
+# Generated data and cache files
+playlist_songs.json
+songs.json
+*.pyc
+*.pyo
+pycache/
+
+# Backup and temporary files
+README*.md
+GETTING_STARTED.txt
+*~
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+.project
+.classpath
+.c9/
+.swp
+.swo
+*~
+
+# Dart/Flutter specific dev files
+.dart_tool/
+.flutter-plugins-dependencies
+.flutter_plugins
+.metadata
+*.g.dart
+*.config.dart
+generated/
+
+# Generated runner code
